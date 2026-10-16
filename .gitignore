@@ -1,0 +1,17 @@
+.env
+.env.*
+!.env.example
+/storage/*
+!/storage/.gitkeep
+__pycache__/
+*.pyc
+*.log
+*.db
+*.db3
+*.sqlite
+*.sqlite3
+*.bak
+*.mdf
+*.ldf
+*.zip
+/vendor/

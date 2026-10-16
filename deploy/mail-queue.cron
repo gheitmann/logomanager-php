@@ -1,0 +1,5 @@
+# Template only: replace all @PLACEHOLDERS@ before use; validate your final configuration.
+# Install as the application user; adjust paths to the production installation.
+# PHP mail() uses the mail transport configured on the server.
+# Ensure the log directory exists and is writable by the application user.
+*/5 * * * * @PHP_CLI@ @APPLICATION_ROOT@/bin/console.php mail-queue >> @MAIL_QUEUE_LOG@ 2>&1

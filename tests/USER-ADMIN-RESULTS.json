@@ -1,0 +1,38 @@
+{
+  "native": "26 user-administration checks passed.",
+  "notifications": "15 administrator-notification checks passed; no mail sent.",
+  "http_checks": 25,
+  "results": [
+    "Anonymous user list denied",
+    "Administrator sees user management",
+    "Users navigation visible for administrators",
+    "HTML usernames escaped",
+    "Maintainer user list denied",
+    "Maintainer direct privilege escalation denied",
+    "Role change requires CSRF",
+    "Normal user list denied",
+    "HTTP grant succeeds",
+    "Granted role effective in existing session",
+    "HTTP revoke succeeds",
+    "Revocation effective in existing session",
+    "Delete confirmation page is read-only",
+    "Wrong deletion confirmation rejected",
+    "Confirmed HTTP deletion succeeds",
+    "Deleted account cannot continue session",
+    "HTTP self deletion blocked",
+    "Administrator sees notification preferences",
+    "Administrator can opt in",
+    "Opt-in persists in account preferences",
+    "Administrator can opt out",
+    "Preference update requires CSRF",
+    "Maintainer cannot see administrator-only preference",
+    "Maintainer cannot enable administrator notifications",
+    "Invalid preference rejected"
+  ],
+  "linux_native": "26 user-administration checks passed.\n15 administrator-notification checks passed; no mail sent.",
+  "live_public_checks": {
+    "homepage": 200,
+    "login": 200,
+    "anonymous_user_management": 403
+  }
+}
