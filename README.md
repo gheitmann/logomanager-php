@@ -1,5 +1,13 @@
 # MediaPortal LogoManager — PHP and MariaDB
 
+## Original project
+
+- Original repository: https://github.com/MediaPortal/MediaPortal-LogoManager
+- Original author(s): morpheusxx, offbyoneBB
+- Licence: GNU GPL v3 (see LICENSE).
+- This repository is an unofficial MediaPortal 1.39 port maintained by the
+  Mediaportal-Plugin-Team. All credit for the original work remains with its authors.
+
 A PHP implementation of the MediaPortal channel-logo catalogue for Linux, nginx/PHP-FPM or Apache, and MariaDB. The existing SOAP 1.1 GetLogos interface, logo GUIDs and public image URL format are retained for MediaPortal clients.
 
 ## Features
